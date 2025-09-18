@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>에너지 팩토리</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>⚡ 에너지 팩토리</h1>
+    <p>에너지: <span id="energy">0</span></p>
+    <button id="clickButton">⚡ 클릭해서 에너지 생성!</button>
+
+    <div class="shop">
+      <h2>상점</h2>
+      <div class="item">
+        <p>🔧 생산기 (+<span id="generatorPower">1</span>/s) - <span id="generatorCost">10</span> 에너지</p>
+        <button id="buyGenerator">구매</button>
+        <p>보유: <span id="generatorCount">0</span></p>
+      </div>
+    </div>
+
+    <div class="upgrades">
+      <h2>업그레이드</h2>
+      <div class="item">
+        <p>💡 클릭당 에너지 +1 - <span id="clickUpgradeCost">50</span> 에너지</p>
+        <button id="buyClickUpgrade">구매</button>
+        <p>레벨: <span id="clickUpgradeLevel">0</span></p>
+      </div>
+      <div class="item">
+        <p>⚙️ 생산기 효율 2배 - <span id="genUpgradeCost">200</span> 에너지</p>
+        <button id="buyGenUpgrade">구매</button>
+        <p>레벨: <span id="genUpgradeLevel">0</span></p>
+      </div>
+    </div>
+
+    <div class="regions">
+      <h2>🌍 지역</h2>
+      <button id="unlockRegionBtn">🚀 새로운 지역 해금 (1000 에너지)</button>
+      <p id="regionStatus">🔒 아직 해금되지 않음</p>
+    </div>
+
+    <div class="save-controls">
+      <button id="resetGame">게임 초기화</button>
+    </div>
+    <p class="footer">자동 저장됨. 새로고침해도 이어서 가능.</p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

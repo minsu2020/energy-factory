@@ -1,0 +1,47 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #121212;
+  color: #ffffff;
+  text-align: center;
+  padding: 40px;
+}
+.container {
+  max-width: 600px;
+  margin: auto;
+  background-color: #1e1e1e;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 20px #000;
+}
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  margin-top: 10px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  background-color: #00bfff;
+  color: white;
+  transition: background-color 0.3s ease;
+}
+button:hover {
+  background-color: #0099cc;
+}
+.shop, .upgrades, .regions {
+  margin-top: 30px;
+  text-align: left;
+}
+.item {
+  background-color: #2c2c2c;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+.footer {
+  margin-top: 30px;
+  font-size: 12px;
+  color: #aaa;
+}
+.save-controls {
+  margin-top: 20px;
+}
